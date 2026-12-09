@@ -135,6 +135,7 @@ export const board = [
   { id: "dell", name: "Dell Gerve", role: "social", group: "members", image: "/img/board-dell.webp", linkedin: "https://www.linkedin.com/company/partners-in-literacy-haitihttps-haiti-literacy-org", personal: false },
   { id: "jacques", name: "Jacques M. Jean", role: "technology", group: "members", image: "/img/board-jacques.webp", linkedin: "https://www.linkedin.com/in/jacques-m-jean/", personal: true },
   { id: "lee", name: "Rev. Mr. Lee Ashton DMG", role: "member", group: "members", image: "/img/board-lee.webp", linkedin: "https://www.linkedin.com/company/partners-in-literacy-haitihttps-haiti-literacy-org", personal: false },
+  { id: "aubrey", name: "Aubrey Dasque", role: "marketing", group: "members", image: "/img/board-aubrey.webp", linkedin: "https://www.linkedin.com/company/partners-in-literacy-haitihttps-haiti-literacy-org", personal: false },
   { id: "fatima", name: "Fatima-Iram Din", role: "executive", group: "leadership", image: "/img/board-fatima.webp", linkedin: "https://www.linkedin.com/company/partners-in-literacy-haitihttps-haiti-literacy-org", personal: false },
   { id: "sara", name: "Dr. Sara Currie Mansbach", role: "founder", group: "founder", image: "/img/board-sara.webp", linkedin: "https://www.linkedin.com/in/sara-mansbach-2a371410", personal: true },
 ] as const;
