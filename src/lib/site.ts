@@ -137,7 +137,7 @@ export const board = [
   { id: "lee", name: "Rev. Mr. Lee Ashton DMG", role: "member", group: "members", image: "/img/board-lee.webp", linkedin: "https://www.linkedin.com/company/partners-in-literacy-haitihttps-haiti-literacy-org", personal: false },
   { id: "aubrey", name: "Aubrey Dasque", role: "marketing", group: "members", image: "/img/board-aubrey.webp", linkedin: "https://www.linkedin.com/company/partners-in-literacy-haitihttps-haiti-literacy-org", personal: false },
   { id: "michelle", name: "Michelle Lamarre", role: "fundraising", group: "members", image: "/img/board-michelle.webp", linkedin: "https://www.linkedin.com/company/partners-in-literacy-haitihttps-haiti-literacy-org", personal: false },
-  { id: "farah", name: "Farah Lamarre", role: "fundraising", group: "members", image: "/img/board-farah.webp", linkedin: "https://www.linkedin.com/company/partners-in-literacy-haitihttps-haiti-literacy-org", personal: false },
+  { id: "farah", name: "Farah Lamarre", role: "fundraising", group: "members", image: "/img/board-farah.webp", linkedin: "https://www.linkedin.com/in/farah-lamarre-3312288/", personal: true },
   { id: "fatima", name: "Fatima-Iram Din", role: "executive", group: "leadership", image: "/img/board-fatima.webp", linkedin: "https://www.linkedin.com/company/partners-in-literacy-haitihttps-haiti-literacy-org", personal: false },
   { id: "sara", name: "Dr. Sara Currie Mansbach", role: "founder", group: "founder", image: "/img/board-sara.webp", linkedin: "https://www.linkedin.com/in/sara-mansbach-2a371410", personal: true },
 ] as const;
