@@ -117,13 +117,21 @@ function BoardCard({
       className="group overflow-hidden rounded-3xl border border-ink/8 bg-white shadow-[var(--shadow-lift)] transition hover:-translate-y-1 hover:shadow-[var(--shadow-deep)]"
     >
       <div className="relative aspect-square overflow-hidden">
-        <Image
-          src={person.image}
-          alt={person.name}
-          fill
-          sizes="(min-width:1024px) 31vw, (min-width:640px) 46vw, 100vw"
-          className="object-cover transition duration-500 group-hover:scale-[1.04]"
-        />
+        {person.image ? (
+          <Image
+            src={person.image}
+            alt={person.name}
+            fill
+            sizes="(min-width:1024px) 31vw, (min-width:640px) 46vw, 100vw"
+            className="object-cover transition duration-500 group-hover:scale-[1.04]"
+          />
+        ) : (
+          <div aria-label={person.name} className="flex h-full w-full items-center justify-center bg-blue">
+            <span className="serif text-6xl font-semibold text-white/90">
+              {person.name.split(" ").map((w) => w[0]).filter((c) => /[A-Z]/.test(c)).slice(0, 2).join("")}
+            </span>
+          </div>
+        )}
         {honored && (
           <span className="absolute left-4 top-4 inline-flex items-center gap-1.5 rounded-full bg-[#c9a227] px-3 py-1.5 text-xs font-semibold text-white shadow-[var(--shadow-lift)]">
             <span aria-hidden>★</span> {t.honorBadge}
