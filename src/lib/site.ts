@@ -126,12 +126,11 @@ export const libraries = [
  * group sets the section on the board page; order within a group is the order here.
  * linkedin: personal profile when known, otherwise the PILH company page.
  */
-export const boardGroups = ["officers", "members", "leadership", "founder"] as const;
+export const boardGroups = ["officers", "members", "leadership", "honor"] as const;
 
 export const board = [
   { id: "yvan", name: "Dr. Yvan Demosthenes", role: "chair", group: "officers", image: "/img/board-yvan.webp", linkedin: "https://www.linkedin.com/in/yvandemosthenes/", personal: true },
   { id: "dan", name: "Dan Linginfelter", role: "treasurer", group: "officers", image: "/img/board-dan.webp", linkedin: "https://www.linkedin.com/in/linginfelterarts/", personal: true },
-  { id: "lisa", name: "Lisa Bodenheimer", role: "secretary", group: "officers", image: "/img/board-lisa.webp", linkedin: "https://www.linkedin.com/company/partners-in-literacy-haitihttps-haiti-literacy-org", personal: false },
   { id: "dell", name: "Dell Gerve", role: "social", group: "members", image: "/img/board-dell.webp", linkedin: "https://www.linkedin.com/company/partners-in-literacy-haitihttps-haiti-literacy-org", personal: false },
   { id: "jacques", name: "Jacques M. Jean", role: "technology", group: "members", image: "/img/board-jacques.webp", linkedin: "https://www.linkedin.com/in/jacques-m-jean/", personal: true },
   { id: "lee", name: "Rev. Mr. Lee Ashton DMG", role: "member", group: "members", image: "/img/board-lee.webp", linkedin: "https://www.linkedin.com/company/partners-in-literacy-haitihttps-haiti-literacy-org", personal: false },
@@ -139,7 +138,8 @@ export const board = [
   { id: "michelle", name: "Michelle Lamarre", role: "fundraising", group: "members", image: "/img/board-michelle.webp", linkedin: "https://www.linkedin.com/company/partners-in-literacy-haitihttps-haiti-literacy-org", personal: false },
   { id: "farah", name: "Farah Lamarre", role: "fundraising", group: "members", image: "/img/board-farah.webp", linkedin: "https://www.linkedin.com/in/farah-lamarre-3312288/", personal: true },
   { id: "fatima", name: "Fatima-Iram Din", role: "executive", group: "leadership", image: "/img/board-fatima.webp", linkedin: "https://www.linkedin.com/company/partners-in-literacy-haitihttps-haiti-literacy-org", personal: false },
-  { id: "sara", name: "Dr. Sara Currie Mansbach", role: "founder", group: "founder", image: "/img/board-sara.webp", linkedin: "https://www.linkedin.com/in/sara-mansbach-2a371410", personal: true },
+  { id: "sara", name: "Dr. Sara Currie Mansbach", role: "founder", group: "honor", image: "/img/board-sara.webp", linkedin: "https://www.linkedin.com/in/sara-mansbach-2a371410", personal: true },
+  { id: "lisa", name: "Lisa Bodenheimer", role: "secretaryRetired", group: "honor", image: "/img/board-lisa.webp", linkedin: "https://www.linkedin.com/company/partners-in-literacy-haitihttps-haiti-literacy-org", personal: false },
 ] as const;
 
 /** Annual reports hosted on the current site until they are re-uploaded. */

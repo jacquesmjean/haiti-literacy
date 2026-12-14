@@ -303,7 +303,8 @@
       "social": "Responsab Rezo Sosyal",
       "technology": "Teknoloji ak Estrateji",
       "marketing": "Responsab maketing",
-      "fundraising": "Kopwezidan pou ranmase lajan"
+      "fundraising": "Kopwezidan pou ranmase lajan",
+      "secretaryRetired": "Ansyen Sekretè Konsèy la, retrete"
     },
     "eyebrow": "Moun nou yo",
     "title": "Konsèy la",
@@ -329,8 +330,11 @@
       "officers": "Ofisye konsèy la",
       "members": "Manm konsèy la",
       "leadership": "Direksyon",
-      "founder": "Fondatè"
-    }
+      "founder": "Fondatè",
+      "honor": "Mi lonè"
+    },
+    "honorLede": "Moun ki bati PILH e ki te sèvi l ak onè. Travay yo toujou ap louvri liv nan zòn riral Ayiti.",
+    "honorBadge": "Onore"
   },
   "concierge": {
     "name": "Sèvitè PILH",

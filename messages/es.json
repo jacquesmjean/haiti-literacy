@@ -303,7 +303,8 @@
       "social": "Responsable de Redes Sociales",
       "technology": "Tecnología y Estrategia",
       "marketing": "Jefe de marketing",
-      "fundraising": "Copresidenta de recaudación de fondos"
+      "fundraising": "Copresidenta de recaudación de fondos",
+      "secretaryRetired": "Secretaria de la Junta, jubilada"
     },
     "eyebrow": "Nuestra gente",
     "title": "La junta",
@@ -329,8 +330,11 @@
       "officers": "Directiva",
       "members": "Miembros de la junta",
       "leadership": "Dirección",
-      "founder": "Fundadora"
-    }
+      "founder": "Fundadora",
+      "honor": "Muro de honor"
+    },
+    "honorLede": "Las personas que construyeron PILH y la sirvieron con distinción. Su trabajo todavía abre libros en las zonas rurales de Haití.",
+    "honorBadge": "Homenaje"
   },
   "concierge": {
     "name": "Asistente PILH",

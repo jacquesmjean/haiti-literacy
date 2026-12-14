@@ -303,7 +303,8 @@
       "social": "Responsable des réseaux sociaux",
       "technology": "Technologie et stratégie",
       "marketing": "Responsable du marketing",
-      "fundraising": "Coprésidente de la collecte de fonds"
+      "fundraising": "Coprésidente de la collecte de fonds",
+      "secretaryRetired": "Secrétaire du conseil, retraitée"
     },
     "eyebrow": "Notre équipe",
     "title": "Le conseil",
@@ -329,8 +330,11 @@
       "officers": "Le bureau",
       "members": "Membres du conseil",
       "leadership": "Direction",
-      "founder": "Fondatrice"
-    }
+      "founder": "Fondatrice",
+      "honor": "Mur d'honneur"
+    },
+    "honorLede": "Les personnes qui ont bâti PILH et l'ont servie avec distinction. Leur travail ouvre encore des livres dans les campagnes d'Haïti.",
+    "honorBadge": "À l'honneur"
   },
   "concierge": {
     "name": "Assistant PILH",

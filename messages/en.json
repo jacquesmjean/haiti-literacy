@@ -303,7 +303,8 @@
       "social": "Social Media Lead",
       "technology": "Technology and Strategy",
       "marketing": "Marketing Head",
-      "fundraising": "Fundraising Co-Chair"
+      "fundraising": "Fundraising Co-Chair",
+      "secretaryRetired": "Board Secretary, retired"
     },
     "eyebrow": "Our people",
     "title": "The board",
@@ -329,8 +330,11 @@
       "officers": "Officers",
       "members": "Board members",
       "leadership": "Staff leadership",
-      "founder": "Founder"
-    }
+      "founder": "Founder",
+      "honor": "Wall of honor"
+    },
+    "honorLede": "The people who built PILH and served it with distinction. Their work still opens books in rural Haiti.",
+    "honorBadge": "Honored"
   },
   "concierge": {
     "name": "PILH Assistant",

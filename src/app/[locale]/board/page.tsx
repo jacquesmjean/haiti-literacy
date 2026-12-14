@@ -53,20 +53,31 @@ export default async function BoardPage(props: {
         );
       })}
 
-      {/* Single-person groups share one row so no card sits alone. */}
-      <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-        {(["leadership", "founder"] as const).map((group) =>
-          board
-            .filter((p) => p.group === group)
+      {board
+        .filter((p) => p.group === "leadership")
+        .map((person, index) => (
+          <div key={person.id} className="mt-14">
+            <GroupHeading title={t.groups.leadership} />
+            <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+              <BoardCard person={person} index={index} t={t} />
+            </div>
+          </div>
+        ))}
+
+      {/* Wall of honor: the founder and retired board members, each marked with a gold star. */}
+      <div className="mt-16 rounded-3xl border border-[#c9a227]/30 bg-[#fbf6e6] p-6 sm:p-10">
+        <div className="flex items-baseline gap-3 border-b border-[#c9a227]/30 pb-3">
+          <span aria-hidden className="text-2xl text-[#c9a227]">★</span>
+          <h2 className="serif text-2xl font-semibold text-ink">{t.groups.honor}</h2>
+        </div>
+        <p className="mt-3 max-w-2xl text-sm leading-relaxed text-ink-soft">{t.honorLede}</p>
+        <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          {board
+            .filter((p) => p.group === "honor")
             .map((person, index) => (
-              <div key={person.id}>
-                <GroupHeading title={t.groups[group]} />
-                <div className="mt-6">
-                  <BoardCard person={person} index={index} t={t} />
-                </div>
-              </div>
-            )),
-        )}
+              <BoardCard key={person.id} person={person} index={index} t={t} honored />
+            ))}
+        </div>
       </div>
 
       <div className="mt-14 rounded-3xl bg-sand/60 p-8" data-reveal>
@@ -92,10 +103,12 @@ function BoardCard({
   person,
   index,
   t,
+  honored = false,
 }: {
   person: Person;
   index: number;
   t: ReturnType<typeof getMessages>["board"];
+  honored?: boolean;
 }) {
   return (
     <article
@@ -111,6 +124,11 @@ function BoardCard({
           sizes="(min-width:1024px) 31vw, (min-width:640px) 46vw, 100vw"
           className="object-cover transition duration-500 group-hover:scale-[1.04]"
         />
+        {honored && (
+          <span className="absolute left-4 top-4 inline-flex items-center gap-1.5 rounded-full bg-[#c9a227] px-3 py-1.5 text-xs font-semibold text-white shadow-[var(--shadow-lift)]">
+            <span aria-hidden>★</span> {t.honorBadge}
+          </span>
+        )}
         {person.personal && (
           <a
             href={person.linkedin}
