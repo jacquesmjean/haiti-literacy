@@ -137,7 +137,7 @@ export const board = [
   { id: "aubrey", name: "Aubrey Dasque", role: "marketing", group: "members", image: "/img/board-aubrey.webp", linkedin: "https://www.linkedin.com/company/partners-in-literacy-haitihttps-haiti-literacy-org", personal: false },
   { id: "michelle", name: "Michelle Lamarre", role: "fundraising", group: "members", image: "/img/board-michelle.webp", linkedin: "https://www.linkedin.com/company/partners-in-literacy-haitihttps-haiti-literacy-org", personal: false },
   { id: "farah", name: "Farah Lamarre", role: "fundraising", group: "members", image: "/img/board-farah.webp", linkedin: "https://www.linkedin.com/in/farah-lamarre-3312288/", personal: true },
-  { id: "paul", name: "Paul Pierre", role: "member", group: "members", image: "", linkedin: "https://www.linkedin.com/company/partners-in-literacy-haitihttps-haiti-literacy-org", personal: false },
+  { id: "paul", name: "Paul Pierre", role: "member", group: "members", image: "/img/board-paul.webp", linkedin: "https://www.linkedin.com/company/partners-in-literacy-haitihttps-haiti-literacy-org", personal: false },
   { id: "fatima", name: "Fatima-Iram Din", role: "executive", group: "leadership", image: "/img/board-fatima.webp", linkedin: "https://www.linkedin.com/company/partners-in-literacy-haitihttps-haiti-literacy-org", personal: false },
   { id: "sara", name: "Dr. Sara Currie Mansbach", role: "founder", group: "honor", image: "/img/board-sara.webp", linkedin: "https://www.linkedin.com/in/sara-mansbach-2a371410", personal: true },
   { id: "lisa", name: "Lisa Bodenheimer", role: "secretaryRetired", group: "honor", image: "/img/board-lisa.webp", linkedin: "https://www.linkedin.com/company/partners-in-literacy-haitihttps-haiti-literacy-org", personal: false },
