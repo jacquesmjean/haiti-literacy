@@ -110,6 +110,8 @@ function BoardCard({
   t: ReturnType<typeof getMessages>["board"];
   honored?: boolean;
 }) {
+  const name: string = person.name;
+  const initials = name.split(" ").map((w) => w[0]).filter((c) => /[A-Z]/.test(c)).slice(0, 2).join("");
   return (
     <article
       data-reveal
@@ -117,7 +119,7 @@ function BoardCard({
       className="group overflow-hidden rounded-3xl border border-ink/8 bg-white shadow-[var(--shadow-lift)] transition hover:-translate-y-1 hover:shadow-[var(--shadow-deep)]"
     >
       <div className="relative aspect-square overflow-hidden">
-        {person.image ? (
+        {(person.image as string) ? (
           <Image
             src={person.image}
             alt={person.name}
@@ -126,9 +128,9 @@ function BoardCard({
             className="object-cover transition duration-500 group-hover:scale-[1.04]"
           />
         ) : (
-          <div aria-label={person.name} className="flex h-full w-full items-center justify-center bg-blue">
+          <div aria-label={name} className="flex h-full w-full items-center justify-center bg-blue">
             <span className="serif text-6xl font-semibold text-white/90">
-              {person.name.split(" ").map((w) => w[0]).filter((c) => /[A-Z]/.test(c)).slice(0, 2).join("")}
+              {initials}
             </span>
           </div>
         )}
