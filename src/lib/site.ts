@@ -139,7 +139,7 @@ export const board = [
   { id: "farah", name: "Farah Lamarre", role: "fundraising", group: "members", image: "/img/board-farah.webp", linkedin: "https://www.linkedin.com/in/farah-lamarre-3312288/", personal: true },
   { id: "paul", name: "Paul Pierre", role: "member", group: "members", image: "/img/board-paul.webp", linkedin: "https://www.linkedin.com/company/partners-in-literacy-haitihttps-haiti-literacy-org", personal: false },
   { id: "fatima", name: "Fatima-Iram Din", role: "executive", group: "leadership", image: "/img/board-fatima.webp", linkedin: "https://www.linkedin.com/company/partners-in-literacy-haitihttps-haiti-literacy-org", personal: false },
-  { id: "sara", name: "Dr. Sara Currie Mansbach", role: "founder", group: "honor", image: "/img/board-sara.webp", linkedin: "https://www.linkedin.com/in/sara-mansbach-2a371410", personal: true },
+  { id: "sara", name: "Dr. Sara Currie Mansbach", role: "founder", group: "honor", image: "/img/board-sara.webp", linkedin: "https://www.linkedin.com/in/dr-sara-mansbach-294a5815/", personal: true },
   { id: "lisa", name: "Lisa Bodenheimer", role: "secretaryRetired", group: "honor", image: "/img/board-lisa.webp", linkedin: "https://www.linkedin.com/company/partners-in-literacy-haitihttps-haiti-literacy-org", personal: false },
 ] as const;
 
